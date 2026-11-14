@@ -1,0 +1,5 @@
+{
+  "name": "winter-theme",
+  "owner": { "name": "Kamil Kolacek" },
+  "plugins": [{ "name": "winter-wonderland", "source": "./" }]
+}
